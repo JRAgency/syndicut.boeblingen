@@ -1,0 +1,15 @@
+{
+  "name": "barber-syndicut-boeblingen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium-Website für Barber Syndicut Böblingen – statisches HTML/CSS/JS, kein Build-Schritt nötig.",
+  "scripts": {
+    "dev": "serve -l 5500 .",
+    "start": "serve -l 5500 .",
+    "build:assets": "node scripts/optimize-assets.mjs"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4",
+    "sharp": "^0.34.2"
+  }
+}

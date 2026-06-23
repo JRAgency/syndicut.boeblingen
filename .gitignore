@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime / local server output
+server.log
+server.err.log
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tooling / harness
+.claude/
